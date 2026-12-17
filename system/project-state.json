@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "project": "AndroidTextAddManager",
+  "status": "in_progress",
+  "coordination_mode": "single_writer",
+  "primary_agent": "codex",
+  "handoff_agents": ["antigravity"],
+  "current_owner": "codex",
+  "branch": "main",
+  "last_verified_commit": "90b29c53b0287263ad79aef4cec579615e7e814f",
+  "last_verified_at": "2026-07-07T03:00:00+09:00",
+  "current_milestone": "Separate native and Web contracts and resolve TypeScript errors.",
+  "next_actions": [
+    "Fix React Navigation screen prop types and add DOM libs for the Web config.",
+    "Prevent native-only background-fetch code from entering the Web bundle."
+  ],
+  "blockers": [
+    "Current TypeScript check reports navigation, DOM, notification, and FileViewer type errors.",
+    "Current Web bundle imports a native TurboModule through react-native-background-fetch."
+  ],
+  "verification": {
+    "secret_scan": "No credential values found in tracked files.",
+    "typescript": "Failed with known type errors; recorded as blocker.",
+    "web_build": "Failed because TurboModuleRegistry is not exported by react-native-web.",
+    "android_local": "assembleDebug passed after dependency pin, ephemeral debug signing, and MainActivity override fix.",
+    "android_ci": "https://github.com/ymtezo/AndroidTextAddManager/actions/runs/28811549110 passed and uploaded the debug APK."
+  },
+  "updated_at": "2026-07-07T03:00:00+09:00"
+}

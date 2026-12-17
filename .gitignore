@@ -1,0 +1,41 @@
+# React Native
+node_modules/
+.expo/
+dist/
+*.log
+npm-debug.log*
+
+# Android
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+
+# iOS
+ios/Pods/
+ios/build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Test
+coverage/
+
+# Temporary
+*.tmp
+*.temp

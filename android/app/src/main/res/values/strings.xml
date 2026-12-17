@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Text Add Manager</string>
+    <string name="search_widget_description">ノートを素早く検索</string>
+    <string name="search_widget_name">検索ウィジェット</string>
+    <string name="add_widget_description">ノートを素早く追加</string>
+    <string name="add_widget_name">追加ウィジェット</string>
+    <string name="ota_version_url" translatable="false">https://uxjreptqrtfxecphzrkf.supabase.co/storage/v1/object/public/ota/com.androidtextaddmanager/version.json</string>
+</resources>
