@@ -1,3 +1,20 @@
+pluginManagement {
+    repositories {
+        maven { url 'https://maven-central.storage-download.googleapis.com/maven2' }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositories {
+        maven { url 'https://maven-central.storage-download.googleapis.com/maven2' }
+        google()
+        mavenCentral()
+    }
+}
+
 rootProject.name = 'AndroidTextAddManager'
 
 apply from: file("../node_modules/@react-native-community/cli-platform-android/native_modules.gradle")
